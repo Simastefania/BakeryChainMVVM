@@ -12,12 +12,13 @@ public class MainApp extends Application {
         MainViewImpl view = new MainViewImpl();
 
         Scene scene = new Scene(view, 900, 700);
-        stage.setScene(scene);
+
         stage.setTitle("Bakery Chain Management");
+        stage.setScene(scene);
         stage.show();
     }
 
     public static void main(String[] args) {
-        launch();
+        launch(args);
     }
 }
